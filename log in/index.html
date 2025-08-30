@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>log in</title>
+    <style>
+        .box {
+            display: flex;
+            flex-direction: column;
+            padding: 20px;
+            box-sizing: border-box;
+            background-color: #e2e4d2;
+        }
+
+        .box>h2 {
+            text-align: center;
+        }
+
+         .bothside {
+            flex: 1;
+            display: flex;
+            gap: 30px;
+        }
+
+        .leftside,
+        .rightside {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        button,
+        input {
+            width: 100%;
+            padding: 15px;
+            border-radius: 5px;
+            border: none;
+            cursor: pointer;
+            box-sizing: border-box;
+        }
+        
+        .or {
+            display: flex;
+            background-color: gray;
+            justify-content: center;
+            text-align: center;
+            width: 3px;
+            height: 110px;
+            transform: translate(0%,30%)
+        }
+
+        .or p {
+            background-color: #f2f2f2;
+            border: 2px solid gray;
+            padding: 10px;
+            height: 12.5px;
+            border-radius: 50%;
+            transform: translate(0%,45%);
+        }
+
+        button.fb {
+            background-color: #3b5998;
+            color: #fff;
+        }
+
+        button.fb:hover {
+            background-color: #1b3e88;
+        }
+
+        button.tw {
+            background-color: #1da1f2;
+            color: #fff;
+        }
+
+        button.tw:hover {
+            background: #0576bd;
+        }
+
+        button.gg {
+            background-color: #db4437;
+            color: #fff;
+        }
+
+        button.gg:hover {
+            background-color: #b91e10;
+        }
+
+        button.login {
+            background-color: #28a745;
+            color: white;
+        }
+
+        button.login:hover {
+            background-color: #0b8026;
+        }
+
+        .bottom {
+            margin-top: 20px;
+            display: flex;
+            justify-content: space-around;
+            background-color: #555;
+            border-radius: 5px;
+            padding: 15px;
+
+        }
+
+        .bottom a {
+            color: #fff;
+            text-decoration: none;
+        }
+
+        .bottom a:hover {
+            color: black;
+        }
+
+        @media (max-width: 600px) {
+            .bothside {
+                flex-direction: column;
+            }
+            .or{
+                display: none;
+            }
+            .bottom{
+                display: flex;
+                flex-direction: column;
+                text-align: center;
+                
+            }
+             .bottom a{
+                padding: 15px;
+             }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <h2>Login with social media or manually</h2>
+        <div class="bothside">
+            <div class="leftside">
+                <button class="fb">Login with Facebook</button>
+                <button class="tw">Login with Twitter</button>
+                <button class="gg">Login with Google</button>
+            </div>
+
+            <div class="or">
+                <p>or</p>
+            </div>
+
+            <div class="rightside">
+                <input type="text" placeholder="Username" />
+                <input type="password" placeholder="Password"/>
+                <button class="login">Login</button>
+            </div>
+        </div>
+        <div class="bottom">
+            <a href="#">Sign in</a>
+            <a href="#">Forgot password?</a>
+        </div>
+    </div>
+</body>
+
+</html>
